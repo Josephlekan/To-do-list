@@ -1,0 +1,48 @@
+ body{
+          font-family: Arial;
+        }
+
+        button {
+          cursor: pointer;
+        }
+
+      .css-view,
+      .render-todo{
+          display: grid;
+          grid-template-columns:200px 150px 100px;
+          column-gap:10px;
+          row-gap: 10px;
+          align-items: center;
+        }
+        
+        .add-button{
+          background-color: green;
+          border: none;
+          padding: 15px;
+          color: white;
+          font-size: 15px;
+          margin-left: 10px;
+        }
+        
+        .del-button{
+          background-color: darkred;
+          border: none;
+          padding: 10px 10px;
+          color: white;
+          font-size: 15px;
+          margin-left:10px;
+        }
+        
+      
+        .render-todo{
+          margin-bottom: 10px;
+        }
+        .name-input,
+        .css-date-input {
+          font-size: 15px;
+          padding: 6px;
+        }
+        
+        .value {
+          text-decoration: line through;
+        }
