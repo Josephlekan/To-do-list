@@ -1,15 +1,20 @@
- body{
+      body{
           font-family: Arial;
-        }
+      }
 
-        button {
+      button, input {
           cursor: pointer;
-        }
+      }
+      .title {
+        font-size: 20px;
+        font-weight: bold;
+        font-style: italic;
+      }
 
       .css-view,
       .render-todo{
           display: grid;
-          grid-template-columns:200px 150px 100px;
+          grid-template-columns:250px 150px 100px;
           column-gap:10px;
           row-gap: 10px;
           align-items: center;
@@ -46,3 +51,42 @@
         .value {
           text-decoration: line through;
         }
+
+        .js-update-link {
+          font-size: 15px;
+          margin-left: 3px;
+          opacity: 0;
+          transition: opacity 0.15s;
+        }
+
+        .update-link:hover .js-update-link {
+          opacity: 1;
+        }
+
+      .input{
+        width: 50px;
+        display: none;
+      }
+
+      .save-link {
+        display: none;
+      }
+
+    
+      :link {
+        font-size: small;
+        margin: 0px;
+        padding: 0px;
+      }
+
+      .is-editing .save-link,
+      .is-editing .input{
+        display: initial;
+      }
+
+      .is-editing .update-link {
+        display: none;
+      }
+
+      
+
